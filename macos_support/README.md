@@ -36,6 +36,20 @@ Optional post-processing (builds Kimodo without touching `third_party/`):
 python macos_support/install_postprocess.py
 ```
 
+On Apple Silicon the installer copies Kimodo to a temp dir and applies CPU-only
+arm64 patches (drop x86 ISA flags, Clang `FORCE_INLINE`, sse2neon, portable
+`Swizzle`). Correction itself runs on CPU — it does not use MPS/CUDA.
+
+Three-panel compare (input | raw FlowHMR | correction v9 + foot-lock discs):
+
+```bash
+python macos_support/make_compare_video.py \
+  --npz output/<stem>/flowhmr_latest.npz \
+  --video output/<stem>/<stem>_30fps.mp4 \
+  --out output/<stem>/compare_input_raw_corrected.mp4 \
+  --corrected-npz output/<stem>/flowhmr_latest_corrected.npz
+```
+
 ## Required assets inside this repository
 
 Download everything into this repo (do not symlink external projects):
