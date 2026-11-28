@@ -32,6 +32,8 @@ https://github.com/user-attachments/assets/22a1eaee-2a04-4600-b7ec-c9b9b5d9d3af
 
 This compare video is **not** produced by the official FlowHMR pipeline. Upstream FlowHMR exports motion artifacts such as NPZ; the left/right preview is produced by this fork’s macOS support utility ([`macos_support/make_compare_video.py`](macos_support/make_compare_video.py)) for local visual checking.
 
+**Runtime note:** on the [Tested on](#tested-on) machine, this demo’s input is under 30 seconds long, but the full macOS / MPS path (FlowHMR pose extraction through compare-video generation) took about **30–40 minutes**. Expect similar wall time for short clips; MPS is workable, but currently much slower than a CUDA GPU setup.
+
 ## Quick start (macOS)
 
 ```bash
