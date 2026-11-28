@@ -1,0 +1,40 @@
+# macOS Apple Silicon (MPS) dependencies for FlowHMR V2M inference & web demo.
+# Replaces the CUDA-only cu118 PyTorch wheel index from requirements.txt while
+# keeping all upstream version constraints intact.
+
+torch==2.5.1
+torchvision==0.20.1
+accelerate==0.30.1
+torchdiffeq==0.2.5
+
+numpy>=1.24.0,<2.0
+scipy>=1.10.0
+transforms3d==0.4.2
+einops>=0.7
+opencv-python>=4.8
+matplotlib>=3.7
+PyYAML>=6.0
+omegaconf>=2.3
+tqdm
+joblib>=1.2
+imageio>=2.30
+
+# Perception & Web demo stack (from tools/web/requirements.txt)
+flask>=3.0
+imageio-ffmpeg>=0.5
+safetensors
+ultralytics==8.4.216
+supervision>=0.25,<0.31
+loguru
+psutil
+tabulate
+pycocotools
+thop
+roma
+yacs
+timm
+braceexpand
+pillow
+termcolor
+pytorch-lightning>=2.0
+huggingface_hub>=0.30,<1.0

@@ -112,7 +112,9 @@ def parse_args():
                    help="FlowHMR checkpoint (config.yml next to it)")
     p.add_argument("--model_cfg", default=None,
                    help="model config yaml (default: config.yml next to the ckpt)")
-    p.add_argument("--device", default="cuda")
+    p.add_argument("--device",
+                   default=(__import__("macos_support").default_device()
+                            if sys.platform == "darwin" else "cuda"))
     p.add_argument("--seed", type=int, default=0)
     p.add_argument("--cfg_scale", type=float, default=1.0)
     p.add_argument("--steps", type=int, default=None,
@@ -161,6 +163,10 @@ def main():
     if args.device.startswith("cuda:"):
         torch.cuda.set_device(args.device)  # YOLOX builds its grids on the current device
     os.chdir(REPO_ROOT)  # body-model / asset paths are repo-relative
+
+    if sys.platform == "darwin":
+        from macos_support import enable_mps_support
+        enable_mps_support()
 
     from flowhmr.pipeline.v2m_inference import V2MInferenceEngine
 
