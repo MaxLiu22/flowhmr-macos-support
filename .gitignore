@@ -7,6 +7,8 @@ grpo_phc_reward_cache*/
 # large assets (see docs/install.md for download)
 assets/body_models/*
 !assets/body_models/README.md
+# local input videos (not the tracked assets/example/example.mp4)
+assets/video/
 data/smpl
 data/smpl/
 data/grpo_gt_pool/
