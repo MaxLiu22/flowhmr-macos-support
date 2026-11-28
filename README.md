@@ -28,7 +28,7 @@ For setup, assets, env vars, and run commands, see **[macos_support/README.md](m
 
 Side-by-side preview of an input clip (left) vs. the SMPL-H mesh driven by FlowHMR motion estimated on macOS / MPS (right):
 
-https://github.com/MaxLiu22/flowhmr-macos-support/raw/main/assets/demo/compare_input_vs_smplh.mp4
+https://github.com/user-attachments/assets/22a1eaee-2a04-4600-b7ec-c9b9b5d9d3af
 
 This compare video is **not** produced by the official FlowHMR pipeline. Upstream FlowHMR exports motion artifacts such as NPZ; the left/right preview is produced by this fork’s macOS support utility ([`macos_support/make_compare_video.py`](macos_support/make_compare_video.py)) for local visual checking.
 
