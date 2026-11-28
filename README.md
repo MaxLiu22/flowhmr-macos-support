@@ -64,6 +64,12 @@ Verified on a **MacBook Pro (Apple M5 Pro, 48 GB)** running **macOS 26.5** (buil
 
 If you are not on macOS, use the [official repository](https://github.com/flowhmr/flowhmr).
 
+## Contact / Collaboration
+
+Questions, collaboration ideas, and commercial inquiries are welcome. If you need help with commercial software deployment, integration, or technical support—whether related to this project or similar work—feel free to reach out:
+
+**Email:** [maxliu2022sz@gmail.com](mailto:maxliu2022sz@gmail.com)
+
 ## License & credit
 
 This repository is released under the [MIT License](LICENSE).
